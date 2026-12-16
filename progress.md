@@ -54,6 +54,7 @@
 | – | 2026-12-12 | PAUSED: S2–S5 still pending (29 MCQs). Log only, no email (no reply to 24 Nov 'stop?' email) | – | no |
 | – | 2026-12-13 | PAUSED: S2–S5 still pending (29 MCQs). Log only, no email (no reply to 24 Nov 'stop?' email) | – | no |
 | – | 2026-12-14 | PAUSED: S2–S5 still pending (29 MCQs). Log only, no email (no reply to 24 Nov 'stop?' email) | – | no |
+| – | 2026-12-16 | PAUSED: S2–S5 still pending (29 MCQs). Log only, no email (no reply to 24 Nov 'stop?' email) | – | no |
 
 ## Per-topic accuracy
 
